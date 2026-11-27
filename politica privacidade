@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade | Atendimento imobiliário de Marcelo Moreira</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #fff; color: #202934; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 3.5rem; }
+    h1, h2 { color: #14263c; line-height: 1.25; }
+    h1 { font-size: clamp(1.9rem, 6vw, 2.6rem); margin: .5rem 0; }
+    h2 { font-size: 1.2rem; margin: 1.6rem 0 .3rem; }
+    p { margin: .5rem 0; }
+    a { color: #154d84; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Política de Privacidade</h1>
+    <p>Formulário do Google Ads para atendimento imobiliário de Marcelo Moreira | Lopes Select</p>
+  </header>
+
+  <section>
+    <h2>Quem é responsável pelos seus dados</h2>
+    <p>O responsável pelas decisões sobre o uso dos dados coletados neste formulário é <strong>[NOME COMPLETO OU RAZÃO SOCIAL DO RESPONSÁVEL PELA COLETA]</strong>.</p>
+  </section>
+
+  <section>
+    <h2>Quais dados coletamos e para quê</h2>
+    <p>O formulário solicita seu nome e telefone. Usamos esses dados para responder ao seu pedido de informações, informar valores e disponibilidade de imóveis, enviar detalhes dos empreendimentos de seu interesse e, se você solicitar, agendar um atendimento ou visita.</p>
+    <p>Podemos responder pelo telefone informado, por ligação ou mensagem. O envio do formulário é voluntário e permite que retornemos ao seu pedido.</p>
+  </section>
+
+  <section>
+    <h2>Quem pode acessar os dados</h2>
+    <p>O Google hospeda o formulário e disponibiliza as informações enviadas ao responsável pela campanha. Os dados podem ser acessados pelo corretor e pelas pessoas autorizadas a receber e atender sua solicitação. As práticas do Google estão descritas na <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
+  </section>
+
+  <section>
+    <h2>Por quanto tempo os dados são mantidos</h2>
+    <p>Mantemos os dados pelo tempo necessário para responder ao seu pedido e acompanhar o atendimento solicitado. Se houver negociação, os dados necessários podem ser mantidos para dar continuidade a ela. Também podemos manter informações quando houver obrigação legal ou necessidade de exercer direitos.</p>
+  </section>
+
+  <section>
+    <h2>Seus direitos e canal de contato</h2>
+    <p>Nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD), você pode pedir confirmação do tratamento, acesso e correção dos seus dados, informações sobre compartilhamento e, quando aplicável, exclusão, bloqueio ou portabilidade. Você também pode pedir que o atendimento por telefone ou mensagem seja encerrado.</p>
+    <p>Para exercer seus direitos ou tirar dúvidas sobre privacidade, use este canal <a href="mailto:marcelobarros.imoveis2026@gmail.com">marcelobarros.imoveis2026@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>
